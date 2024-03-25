@@ -15,6 +15,7 @@ Allows you to see over longer distances by pre rendering further away chunks as 
 
 
 _On_ By Default Mods, these are mods that are Enabled by default in the launcher upon first installation:
+
 These mods come in two categories: _Optimization_ and _Utilities_
 
 **Utilities**:
