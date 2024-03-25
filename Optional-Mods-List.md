@@ -25,6 +25,7 @@ BetterF3 is a mod that replaces Minecraft's original debug HUD with a highly cus
 Adds the ability to search for keybinds using their name in the KeyBinding menu, Adds a button that will only show KeyBindings that conflict with each other, which makes it easier to fix them. And you also have the ability to see what keys are available to be bound.
 
 **Optimization:**
+
 [Model Gap Fix](https://modrinth.com/mod/modelfix):
 A mod that fixes texture scaling and spacing bugs
 
