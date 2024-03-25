@@ -1,7 +1,8 @@
 Here is a list of the optional client side mods and what they do:
 
 _Off_ By Default Mods, these are mods that are disabled by default in the launcher upon first installation:
-[Mouse Tweaks](https://modrinth.com/mod/mouse-tweaks):<br>
+
+[Mouse Tweaks](https://modrinth.com/mod/mouse-tweaks):
 Mouse Tweaks replaces the standard RMB dragging mechanic, adds two new LMB dragging mechanics and an ability to quickly move items with the scroll wheel.
 
 [WTHIT](https://modrinth.com/mod/wthit):
