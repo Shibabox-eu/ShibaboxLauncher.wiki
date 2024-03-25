@@ -11,7 +11,7 @@ WTHIT is a mod that adds an in-game tooltip at the top of your screen with infor
 Clumps groups XP orbs together into a single entity to reduce lag when there are many in a small area. On top of this, it also makes the player immediately collect the orbs once they touch the player.
 
 [Distant Horizons](https://modrinth.com/mod/distanthorizons):
-Allows you to see over longer distances by pre rendering further away chunks as LOD(Level Of Detail) models ```diff - **WARNING! unless an area is pre-rendered it may look very odd with large chunks of world in the distance** ```
+Allows you to see over longer distances by pre rendering further away chunks as LOD(Level Of Detail) models **WARNING! unless an area is pre-rendered it may look very odd with large chunks of world in the distance**
 
 
 _On _By Default Mods, these are mods that are Enabled by default in the launcher upon first installation:
