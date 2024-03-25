@@ -18,6 +18,7 @@ _On _By Default Mods, these are mods that are Enabled by default in the launcher
 These mods come in two categories: _Optimization_ and _Utilities_
 
 **Utilities**:
+
 [BetterF3](https://modrinth.com/mod/betterf3):
 BetterF3 is a mod that replaces Minecraft's original debug HUD with a highly customizable, more human-readable HUD. You can customize colors, position, add spacings, and more.
 
